@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,7 +16,18 @@
   <link rel="icon" type="image/jpeg" href="assets/profile.jpg">
   <link rel="stylesheet" href="style.css">
 
+  <style>
+    .card-icon {
+      width: 90px;
+      height: 90px;
+      border-radius: 22px;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 20px;
+    }
+  </style>
 </head>
+
 <body>
 
   <header class="topbar">
@@ -35,18 +45,17 @@
     <section class="hero" id="home">
 
       <img
-  src="/Testing-/assets/banner.jpg"
-  alt="GOON INFO Banner"
-  class="hero-banner"
->
+        src="/Testing-/assets/banner.jpg"
+        alt="GOON INFO Banner"
+        class="hero-banner"
+      >
 
       <div class="hero-content">
 
         <img
-  src="/Testing-/assets/profile.jpg"
-  alt="GN GOON NETWORK Logo"
-  class="profile-logo"
-
+          src="/Testing-/assets/profile.jpg"
+          alt="GN GOON NETWORK Logo"
+          class="profile-logo"
         >
 
         <p class="eyebrow">COMMUNITY DIRECTORY & UPDATES</p>
@@ -75,29 +84,49 @@
 
       <div class="community-grid">
 
+        <!-- GOONIVERSE -->
         <article class="community-card">
-          <div class="card-icon">GV</div>
+
+          <img
+            src="https://cdn.discordapp.com/icons/1511254964327026759/a_c099e4aba40a69ca67ee408f8e3fcdcb.webp?size=3072&animated=true"
+            alt="GOONIVERSE 18+ Logo"
+            class="card-icon"
+          >
+
           <h3>GOONIVERSE</h3>
+
           <p>
             Discover the GOONIVERSE community,
             its information and announcements.
           </p>
+
           <a href="https://discord.gg/gooniverse"
              target="_blank" rel="noopener noreferrer">
             Visit Community →
           </a>
+
         </article>
 
+        <!-- GOON CITY -->
         <article class="community-card">
-          <div class="card-icon">GC</div>
+
+          <img
+            src="https://cdn.discordapp.com/icons/1552374901938065518/00116d38dace019eade895a96de91a77.webp?size=3072"
+            alt="GOON CITY 18+ Logo"
+            class="card-icon"
+          >
+
           <h3>GOON CITY</h3>
+
           <p>
             Explore Goon City community information
             and updates.
           </p>
+
           <a href="#updates">
             Explore Updates →
           </a>
+
         </article>
 
       </div>
@@ -113,7 +142,9 @@
 
       <div class="update-card">
         <span class="update-tag">INFORMATION</span>
+
         <h3>Welcome to GOON INFO</h3>
+
         <p>
           This is the central directory for community
           information and updates.
@@ -126,7 +157,9 @@
 
   <footer>
     <div class="footer-brand">GOON<span> INFO</span></div>
+
     <p>Community Directory & Updates</p>
+
     <p class="copyright">
       © <span id="year"></span> GOON INFO. All rights reserved.
     </p>
