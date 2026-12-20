@@ -1,6 +1,137 @@
-<div class="hero-banner">
-    <img src="./banner.jpg" alt="GOON INFO Banner">
-</div>
-<div class="gn-logo">
-    <img src="./profile.jpg" alt="GN GOON NETWORK">
-</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>GOON INFO — Community Directory & Updates</title>
+
+  <meta name="description" content="GOON INFO — Official information directory for GOONIVERSE and Goon City.">
+
+  <meta property="og:title" content="GOON INFO">
+  <meta property="og:description" content="GOONIVERSE • Goon City • Community Directory & Updates">
+  <meta property="og:image" content="assets/banner.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" type="image/jpeg" href="assets/profile.jpg">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand">GOON<span> INFO</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#communities">Communities</a>
+      <a href="#updates">Updates</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <img
+        src="assets/banner.jpg"
+        alt="GOON INFO Banner"
+        class="hero-banner"
+      >
+
+      <div class="hero-content">
+
+        <img
+          src="assets/profile.jpg"
+          alt="GN GOON NETWORK Logo"
+          class="profile-logo"
+        >
+
+        <p class="eyebrow">COMMUNITY DIRECTORY & UPDATES</p>
+
+        <h1>WELCOME TO <span>GOON INFO</span></h1>
+
+        <p class="hero-description">
+          Your central information hub for GOONIVERSE
+          and Goon City.
+        </p>
+
+        <a href="#communities" class="primary-btn">
+          Explore Communities
+        </a>
+
+      </div>
+    </section>
+
+    <section class="section" id="communities">
+
+      <div class="section-heading">
+        <p class="eyebrow">OUR NETWORK</p>
+        <h2>COMMUNITIES</h2>
+        <p>Explore our community network.</p>
+      </div>
+
+      <div class="community-grid">
+
+        <article class="community-card">
+          <div class="card-icon">GV</div>
+          <h3>GOONIVERSE</h3>
+          <p>
+            Discover the GOONIVERSE community,
+            its information and announcements.
+          </p>
+          <a href="https://discord.gg/gooniverse"
+             target="_blank" rel="noopener noreferrer">
+            Visit Community →
+          </a>
+        </article>
+
+        <article class="community-card">
+          <div class="card-icon">GC</div>
+          <h3>GOON CITY</h3>
+          <p>
+            Explore Goon City community information
+            and updates.
+          </p>
+          <a href="#updates">
+            Explore Updates →
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section updates-section" id="updates">
+
+      <div class="section-heading">
+        <p class="eyebrow">LATEST INFORMATION</p>
+        <h2>UPDATES & ANNOUNCEMENTS</h2>
+        <p>Stay informed about community news.</p>
+      </div>
+
+      <div class="update-card">
+        <span class="update-tag">INFORMATION</span>
+        <h3>Welcome to GOON INFO</h3>
+        <p>
+          This is the central directory for community
+          information and updates.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-brand">GOON<span> INFO</span></div>
+    <p>Community Directory & Updates</p>
+    <p class="copyright">
+      © <span id="year"></span> GOON INFO. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
