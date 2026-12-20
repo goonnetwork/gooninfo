@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>GOON INFO — Community Directory & Updates</title>
+  <title>GOON NETWORK INFO — Community Directory & Updates</title>
 
   <meta name="description" content="GOON INFO — Official information directory for GOONIVERSE and Goon City.">
 
@@ -18,6 +18,9 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
+
+    /* COMMUNITY LOGOS */
+
     .card-icon {
       width: 90px;
       height: 90px;
@@ -27,6 +30,8 @@
       margin-bottom: 20px;
     }
 
+    /* SOCIAL LINKS */
+
     .social-links {
       text-align: center;
     }
@@ -34,23 +39,74 @@
     .social-buttons {
       display: flex;
       justify-content: center;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 15px;
-      margin-top: 25px;
+      gap: 18px;
+      margin-top: 30px;
     }
 
     .social-buttons a {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 190px;
+      padding: 15px 26px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #A855F7, #7E22CE);
+      color: #ffffff;
       text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      border: 1px solid #C084FC;
+      box-shadow: 0 0 18px rgba(168, 85, 247, 0.25);
+      transition: all 0.3s ease;
     }
+
+    .social-buttons a:hover {
+      background: linear-gradient(135deg, #C084FC, #9333EA);
+      box-shadow: 0 0 25px rgba(168, 85, 247, 0.55);
+      transform: translateY(-4px);
+    }
+
+    .social-buttons a:active {
+      transform: scale(0.97);
+    }
+
+    .social-icon {
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    /* MOBILE RESPONSIVE */
+
+    @media (max-width: 480px) {
+
+      .social-buttons {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .social-buttons a {
+        width: 80%;
+        max-width: 260px;
+      }
+
+    }
+
   </style>
 </head>
 
 <body>
 
   <!-- HEADER -->
+
   <header class="topbar">
-    <a href="#home" class="brand">GOON<span> INFO</span></a>
+
+    <a href="#home" class="brand">
+      GOON<span> INFO</span>
+    </a>
 
     <nav>
       <a href="#home">Home</a>
@@ -58,11 +114,14 @@
       <a href="#social">Social Links</a>
       <a href="#updates">Updates</a>
     </nav>
+
   </header>
+
 
   <main>
 
     <!-- HERO SECTION -->
+
     <section class="hero" id="home">
 
       <img
@@ -79,9 +138,13 @@
           class="profile-logo"
         >
 
-        <p class="eyebrow">COMMUNITY DIRECTORY & UPDATES</p>
+        <p class="eyebrow">
+          COMMUNITY DIRECTORY & UPDATES
+        </p>
 
-        <h1>WELCOME TO <span>GOON INFO</span></h1>
+        <h1>
+          WELCOME TO <span>GOON INFO</span>
+        </h1>
 
         <p class="hero-description">
           Your central information hub for GOONIVERSE
@@ -93,20 +156,29 @@
         </a>
 
       </div>
+
     </section>
 
+
     <!-- COMMUNITIES SECTION -->
+
     <section class="section" id="communities">
 
       <div class="section-heading">
+
         <p class="eyebrow">OUR NETWORK</p>
+
         <h2>COMMUNITIES</h2>
+
         <p>Explore our community network.</p>
+
       </div>
+
 
       <div class="community-grid">
 
         <!-- GOONIVERSE -->
+
         <article class="community-card">
 
           <img
@@ -132,7 +204,9 @@
 
         </article>
 
+
         <!-- GOON CITY -->
+
         <article class="community-card">
 
           <img
@@ -155,53 +229,83 @@
         </article>
 
       </div>
+
     </section>
 
+
     <!-- SOCIAL LINKS SECTION -->
+
     <section class="section social-links" id="social">
 
       <div class="section-heading">
+
         <p class="eyebrow">STAY CONNECTED</p>
+
         <h2>CONNECT WITH US</h2>
+
         <p>
           Follow GOON NETWORK on our official platforms.
         </p>
+
       </div>
 
+
       <div class="social-buttons">
+
+        <!-- PATREON BUTTON -->
 
         <a
           href="https://www.patreon.com/Gooniversepremium"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Visit Patreon →
+
+          <span class="social-icon">P</span>
+
+          <span>VISIT PATREON →</span>
+
         </a>
+
+
+        <!-- X BUTTON -->
 
         <a
           href="https://x.com/goonnetcg"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Follow on X →
+
+          <span class="social-icon">𝕏</span>
+
+          <span>FOLLOW ON X →</span>
+
         </a>
 
       </div>
 
     </section>
 
+
     <!-- UPDATES SECTION -->
+
     <section class="section updates-section" id="updates">
 
       <div class="section-heading">
+
         <p class="eyebrow">LATEST INFORMATION</p>
+
         <h2>UPDATES & ANNOUNCEMENTS</h2>
+
         <p>Stay informed about community news.</p>
+
       </div>
+
 
       <div class="update-card">
 
-        <span class="update-tag">INFORMATION</span>
+        <span class="update-tag">
+          INFORMATION
+        </span>
 
         <h3>Welcome to GOON INFO</h3>
 
@@ -216,10 +320,14 @@
 
   </main>
 
+
   <!-- FOOTER -->
+
   <footer>
 
-    <div class="footer-brand">GOON<span> INFO</span></div>
+    <div class="footer-brand">
+      GOON<span> INFO</span>
+    </div>
 
     <p>Community Directory & Updates</p>
 
@@ -228,6 +336,9 @@
     </p>
 
   </footer>
+
+
+  <!-- JAVASCRIPT -->
 
   <script src="script.js"></script>
 
